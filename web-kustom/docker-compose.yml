@@ -1,0 +1,11 @@
+services:
+  web-pribadi:
+    build: .
+    ports:
+      - "8080:80"
+    container_name: "web-pribadi"
+
+  database-cache:
+    image: redis:alpine
+    container_name: "redis-cache"
+    
